@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadsBridge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="max-w-7xl mx-auto ">
+
+    <div class="bg-gradient-to-b from-white to-[#FFA500]/10  pb-40 overflow-x-hidden">
+        <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-6 md:px-12 relative z-50">
+            <img src="/images/Logo.png" alt="Logo" class="h-8">
+
+            <!-- Desktop nav (existing, already responsive) -->
+            <div class="hidden md:flex items-center gap-10">
+                <div class="flex gap-8 font-bold text-gray-800">
+                    <a href="#" class="text-orange-500 border-b-2 border-orange-500">Services</a>
+                    <a href="#" class="hover:text-orange-500 transition-colors">About</a>
+                    <a href="#" class="hover:text-orange-500 transition-colors">Contact</a>
+                </div>
+                <button
+                    class="bg-orange-500 text-black border-2 border-black px-4 py-2.5 rounded-full font-extrabold shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-y-0.5 active:shadow-none transition-all">
+                    Book a Free Consultation
+                </button>
+            </div>
+
+            <!-- Mobile nav (new) -->
+            <div class="md:hidden flex items-center justify-between px-4 py-4">
+                <!-- Hamburger button -->
+                <button id="mobile-menu-btn" class="text-gray-800 font-bold text-xl">
+                    ☰
+                </button>
+                <!-- Mobile CTA (smaller) -->
+                <button
+                    class="bg-orange-500 text-black px-4 py-2 rounded-full font-bold text-sm shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-none transition-all">
+                    Book Now
+                </button>
+            </div>
+
+            <!-- Mobile menu dropdown -->
+            <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200 px-4 py-4 space-y-4">
+                <a href="#" class="block font-bold text-gray-800 hover:text-orange-500 py-2">Services</a>
+                <a href="#" class="block font-bold text-gray-800 hover:text-orange-500 py-2">About</a>
+                <a href="#" class="block font-bold text-gray-800 hover:text-orange-500 py-2">Contact</a>
+                <a href="#"
+                    class="block bg-orange-500 text-black px-6 py-3 rounded-full font-extrabold text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-y-0.5 hover:shadow-none transition-all">Book
+                    a Free Consultation</a>
+            </div>
+
+        </nav>
+
+        <main class="relative max-w-7xl mx-auto flex flex-col items-center justify-between pt-20 px-4 text-center">
+
+            <div
+                class="hidden lg:block absolute left-4 top-24 w-60 bg-white p-5 rounded-2xl shadow-2xl border border-gray-100 animate-float-left">
+                <p class="text-left font-bold text-gray-800 mb-4 text-xs">Total Incomes</p>
+                <div class="flex items-end gap-2 h-24">
+                    <div class="w-full bg-gray-100 rounded-t-sm h-[30%]"></div>
+                    <div class="w-full bg-gray-100 rounded-t-sm h-[50%]"></div>
+                    <div class="w-full bg-orange-500 rounded-t-sm h-[85%]"></div>
+                    <div class="w-full bg-gray-100 rounded-t-sm h-[40%]"></div>
+                    <div class="w-full bg-gray-100 rounded-t-sm h-[20%]"></div>
+                </div>
+            </div>
+
+            <div class="inline-flex items-center gap-2   px-4 py-2 rounded-xl mb-8 shadow-sm">
+                <img src="/images/image 6.png" alt="Amazon" class="h-5">
+                <p class="text-sm font-semibold text-gray-600">Your Full-Service <span
+                        class="text-orange-500 font-bold">Amazon Partner</span></p>
+            </div>
+
+            <h1
+                class="heading-font text-2xl md:text-3xl lg:text-5xl font-bold  leading-[0.95] uppercase tracking-tighter max-w-5xl">
+                Turn Your Amazon Struggles <br class="hidden md:block">
+                into Success—Save Time, <br class="hidden md:block">
+                <span class="text-orange-500 italic">Maximize Profits!</span>
+            </h1>
+
+            <div class="mt-14 relative">
+                <button
+                    class="bg-orange-500 text-black border-[3px] border-black px-12 py-5 rounded-full text-2xl font-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
+                    Book a Free Consultation
+                </button>
+
+
+            </div>
+
+            <div
+                class="hidden lg:flex absolute right-4 top-40 bg-white p-5 rounded-[2.5rem] shadow-2xl border border-gray-50 items-center gap-4 animate-float-right">
+                <div class="flex -space-x-3">
+                    <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1"
+                        alt="">
+                    <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2"
+                        alt="">
+                    <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=3"
+                        alt="">
+                </div>
+                <div class="text-left">
+                    <p class="font-black text-gray-900 leading-none text-lg">45k+ Users</p>
+                    <p class="text-[10px] font-bold text-orange-500 mt-1">⭐ 4.7 Rating</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- market statistics  -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-center font-bold text-xl mb-12 tracking-tight">Amazon Market Statistics Worldwide 2024</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 ">
+            <div class="bg-white p-10 rounded-3xl border border-gray-100 shadow-sm text-center">
+                <h3 class="heading-font text-5xl font-bold mb-2 ">600 million</h3>
+                <p class="text-gray-500 text-sm">Amazon Offers Over Products</p>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl border border-gray-100 shadow-sm text-center">
+                <h3 class="heading-font text-5xl font-bold mb-2">$638.0 billion</h3>
+                <p class="text-gray-500 text-sm">Amazon Global Net Sales Revenue</p>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl border border-gray-100 shadow-sm text-center">
+                <h3 class="heading-font text-5xl font-bold mb-2">11.95 million</h3>
+                <p class="text-gray-500 text-sm">Amazon Handles Orders Daily</p>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl border border-gray-100 shadow-sm text-center">
+                <h3 class="heading-font text-5xl font-bold mb-2">$1.6 billion</h3>
+                <p class="text-gray-500 text-sm">Amazon Average Daily Sales Revenue</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6  text-center">
+        <div class="inline-flex items-center gap-2 mb-8">
+            <div class=" p-1 rounded">
+                <img src="/images/image 6.png" alt="Amazon" class="h-full">
+            </div>
+            <span class="text-orange-500 font-bold text-sm">Our Story</span>
+        </div>
+
+        <h2 class="heading-font text-3xl md:text-4xl font-bold leading-tight uppercase mb-8">
+            Struggling With Amazon Sales? Let's Scale Your Business—<span class="text-orange-500">Faster,
+                Smarter,</span> & Stress-Free!
+        </h2>
+
+        <p class="text-gray-600 leading-relaxed max-w-2xl mx-auto mb-12">
+            Amazon is complex, but success doesn't have to be. At <span
+                class="text-orange-500 font-bold">FINTRIXX</span>, we help sellers increase sales, optimize ads, rank
+            higher, and expand into new markets without wasting time or money.Let's turn your struggles into scalable
+            success!
+        </p>
+
+        <button
+            class="bg-orange-500 text-black border-2 border-black px-10 py-4 rounded-full font-black text-lg shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+            Book a Free Strategy Call
+        </button>
+    </section>
+
+    <!-- why choose us  -->
+
+    <section class="bg-[#111111] py-20 md:py-24 px-6 overflow-hidden relative mt-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="text-left z-10 px-10">
+
+                <div
+                    class="inline-flex items-center gap-2 mb-6  pr-4 rounded-lg overflow-hidden border border-gray-800">
+                    <div class=" p-2">
+                        <img src="/images/image 6.png" alt="Amazon" class="h-4 ">
+                    </div>
+                    <span class="text-white text-[10px] uppercase tracking-wider font-black">
+                        Why <span class="text-orange-500">Choose Us</span>
+                    </span>
+                </div>
+
+                <h2
+                    class="heading-font text-white text-4xl md:text-4xl lg:text-5xl font-bold uppercase leading-[0.9] mb-8">
+                    Why Choose <span class="text-orange-500">FINTRIXX?</span>
+                </h2>
+
+                <div class="max-w-xl mb-10">
+                    <p class="text-gray-400 leading-relaxed text-base md:text-lg mb-4">
+                        Amazon is tough—we make it easy. At FINTRIXX, we help sellers rank higher, scale faster, & sell
+                        smarter.
+                        We analyze trends, optimize ads, manage inventory, & protect your account so you can focus on
+                        your business.
+                    </p>
+
+                    <p class="text-white font-bold flex items-center gap-2 italic">
+                        No more guesswork. No more wasted money. Just real results.
+                    </p>
+                </div>
+
+                <button
+                    class="bg-[#FFA500] text-black border-2 border-black px-8 md:px-10 py-3 md:py-4 rounded-full font-black text-base md:text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                    Book a Free Consultation
+                </button>
+
+            </div>
+
+            <!-- RIGHT GRAPHIC AREA -->
+            <div class="relative flex  items-center h-[420px] md:h-[500px]">
+
+                <!-- decorative circle -->
+                <div
+                    class="hidden md:block absolute  w-[450px] h-[450px] border-[40px] border-transparent border-r-[#1A1A1A] rounded-full rotate-[15deg] pointer-events-none">
+                </div>
+                <div
+                    class="hidden md:block absolute right-35 w-[450px] h-[450px] border-[50px] border-transparent border-r-[#1A1A1A] rounded-full rotate-[15deg] pointer-events-none">
+                </div>
+
+                <!-- center logo circle -->
+                <div
+                    class="relative z-10 w-56 h-56 md:w-80 md:h-80 bg-[#161616] rounded-full border border-orange-500/30 flex items-center justify-center shadow-[8px_8px_0px_0px_rgba(0,0,0,0.5)]">
+
+                    <div
+                        class="w-36 h-36 md:w-56 md:h-56 rounded-full border border-orange-500/20 flex items-center justify-center">
+                        <img src="/images/Logo.png" alt="Icon" class="w-28 md:w-44 object-contain">
+                    </div>
+
+                </div>
+
+                <!-- feature cards -->
+                <div class="absolute right-2 flex flex-col gap-4 z-10">
+
+                    <div
+                        class="bg-[#1A1A1A] border border-gray-800 p-4 rounded-xl flex items-center gap-4 shadow-lg w-56 md:w-64 md:-translate-x-16 rotate-[-2deg]">
+                        <div class="bg-gray-800 p-2 rounded-lg">🚀</div>
+                        <span class="text-white font-bold text-sm">Proven Expertise</span>
+                    </div>
+
+                    <div
+                        class="bg-[#1A1A1A] border border-gray-800 p-4 rounded-xl flex items-center gap-4 shadow-lg w-56 md:w-64 md:-translate-x-4 rotate-[1deg]">
+                        <div class="bg-gray-800 p-2 rounded-lg">🚀</div>
+                        <span class="text-white font-bold text-sm">Maximized Visibility</span>
+                    </div>
+
+                    <div
+                        class="bg-[#1A1A1A] border border-gray-800 p-4 rounded-xl flex items-center gap-4 shadow-lg w-56 md:w-64 md:-translate-x-4 rotate-[1deg]">
+                        <div class="bg-gray-800 p-2 rounded-lg">🚀</div>
+                        <span class="text-white font-bold text-sm">Strategic Growth</span>
+                    </div>
+
+                    <div
+                        class="bg-[#1A1A1A] border border-gray-800 p-4 rounded-xl flex items-center gap-4 shadow-lg w-56 md:w-64 md:-translate-x-16 rotate-[2deg]">
+                        <div class="bg-gray-800 p-2 rounded-lg">🚀</div>
+                        <span class="text-white font-bold text-sm">Exclusive Partnerships</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-[#f3f3f3] py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+
+            <!-- Small Badge -->
+            <div class="inline-flex items-center gap-2 bg-white px-4 py-1 rounded-full border border-gray-200 mb-6">
+                <img src="/images/image 6.png" alt="">
+                <span class="text-sm text-gray-700">Our Services</span>
+            </div>
+
+            <!-- Heading -->
+            <h2 class="text-4xl md:text-5xl font-bold mb-3">
+                Scale Smarter, <span class="text-orange-500">Sell Faster</span>
+            </h2>
+
+            <p class="text-gray-600 mb-12">
+                We handle everything Amazon so you can focus on growing.
+            </p>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+
+                <!-- Service 1 -->
+                <div
+                    class="bg-white border border-gray-200 rounded-xl p-6 flex justify-between items-start hover:shadow-lg transition">
+
+                    <div>
+                        <h3 class="text-orange-500 font-semibold mb-3">
+                            Amazon Growth & Advertising
+                        </h3>
+
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li class="flex items-start gap-2">
+                                ✔ Bid & Budget Optimization – Higher ROI, lower ACOS.
+                            </li>
+
+                            <li class="flex items-start gap-2">
+                                ✔ Monthly PPC Strategy – Tailored for long-term growth.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <img src="/images/Body Text (1).png" class="w-12 h-12" alt="">
+                </div>
+
+
+                <!-- Service 2 -->
+                <div
+                    class="bg-white border border-gray-200 rounded-xl p-6 flex justify-between items-start hover:shadow-lg transition">
+
+                    <div>
+                        <h3 class="text-orange-500 font-semibold mb-3">
+                            SEO & Product Ranking
+                        </h3>
+
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Organic & Sponsored Ranking – More visibility, more sales</li>
+                            <li>✔ Keyword & Competitor Analysis – Stay ahead of the competition.</li>
+                        </ul>
+                    </div>
+
+                    <img src="/images/Body Text.png" class="w-12 h-12" alt="">
+                </div>
+
+
+                <!-- Service 3 -->
+                <div
+                    class="bg-white border border-gray-200 rounded-xl p-6 flex justify-between items-start hover:shadow-lg transition">
+
+                    <div>
+                        <h3 class="text-orange-500 font-semibold mb-3">
+                            Inventory & Account Management
+                        </h3>
+
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Inventory Forecasting & Restocking – No stockouts, no overstocking.</li>
+                            <li>✔ Amazon Account Health & Compliance – Avoid suspensions & violations.</li>
+                        </ul>
+                    </div>
+
+                    <img src="/images/Body Text (2).png" class="w-12 h-12" alt="">
+                </div>
+
+
+                <!-- Service 4 -->
+                <div
+                    class="bg-white border border-gray-200 rounded-xl p-6 flex justify-between items-start hover:shadow-lg transition">
+
+                    <div>
+                        <h3 class="text-orange-500 font-semibold mb-3">
+                            Scaling & Expansion
+                        </h3>
+
+                        <ul class="space-y-2 text-gray-600 text-sm">
+                            <li>✔ Launching New Products – Market research backed success.</li>
+                            <li>✔ International Expansion – Sell beyond borders with ease.</li>
+                        </ul>
+                    </div>
+
+                    <img src="/images/grap.png" class="w-12 h-12" alt="">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-[#111111] py-24 px-6 overflow-hidden border-t border-gray-800">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+            <div class="flex items-start justify-center lg:justify-start h-[550px] px-10 gap-0">
+
+                <div
+                    class=" w-64 h-[400px] rounded-3xl overflow-hidden shadow-2xl border border-gray-800 ">
+                    <img src="/images/image (1).png" alt="Approach 1" class="w-full h-full object-cover">
+                </div>
+
+                <div
+                    class="self-end w-64 h-[350px] rounded-3xl overflow-hidden shadow-2xl border border-gray-800 -ml-24 mb-10">
+                    <img src="/images/image.png" alt="Approach 2" class="w-full h-full object-cover">
+                </div>
+
+            </div>
+
+            <div class="text-left">
+                <h2 class="heading-font text-white text-6xl md:text-7xl font-bold uppercase mb-12">
+                    Our <span class="text-orange-500">Approach</span>
+                </h2>
+
+                <div class="space-y-8">
+                    <div class="border-b border-gray-800 pb-6">
+                        <h3
+                            class="flex items-center gap-3 text-white text-xl font-bold opacity-60 hover:opacity-100 transition cursor-pointer">
+                            <span>🎯</span> Mission
+                        </h3>
+                    </div>
+
+                    <div class="border-l-2 border-orange-500 pl-6 py-2">
+                        <h3 class="flex items-center gap-3 text-white text-xl font-bold mb-4">
+                            <span>🌍</span> Vision
+                        </h3>
+                        <p class="text-gray-400 leading-relaxed text-sm md:text-base">
+                            Founded in 1983, SecureWealth was created to address the challenges of traditional
+                            banking—long queues, complicated processes, and limited access. We started with a vision to
+                            make banking simple, accessible, and convenient for everyone. Today, we proudly serve 7+
+                            million users, helping them manage their finances with ease.
+                        </p>
+                    </div>
+
+                    <div class="pt-6">
+                        <button
+                            class="bg-orange-500 text-black border-2 border-white px-8 py-3.5 rounded-full font-black text-sm uppercase shadow-[4px_4px_0px_0px_rgba(255,255,255,0.1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                            Book a Free Strategy Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="bg-[#F9FAFB] py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+        
+        <div class="inline-flex items-center gap-2 mb-6 bg-white border border-gray-200 pr-4 rounded-lg overflow-hidden shadow-sm">
+            <div class=" p-2">
+                <img src="/images/image 6.png" alt="Amazon" class="h-4 ">
+            </div>
+            <span class="text-gray-600 text-xs font-bold uppercase tracking-tight">Growth <span class="text-orange-500">Business</span></span>
+        </div>
+
+        <h2 class="heading-font text-5xl md:text-7xl font-bold text-[#111] uppercase leading-[0.9] mb-6">
+            The Harsh Reality of <br> Selling on <span class="text-orange-500">Amazon</span>
+        </h2>
+        
+        <p class="text-gray-500 max-w-2xl mx-auto mb-16 text-lg font-medium">
+            Selling on Amazon is tough. Do these struggles sound familiar? Without the right strategy, you're losing money, time, and opportunities.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Lost in Competition?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        10M+ sellers & 350M+ products how do you stand out?
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Burning Cash on Ads?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        PPC feels like a money pit with no returns.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Low Rankings?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        Amazon’s complex algorithms keep changing.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Inventory Headaches?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        Stockouts, overstocking, at the wrong time?
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Risk of Account Suspension?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        Amazon's strict policies make selling stressful.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left flex flex-col hover:shadow-md transition-shadow">
+                <h4 class="text-orange-400 font-bold mb-4">Wasting Time & Getting Stuck?</h4>
+                <div class="border-l-2 border-orange-200 pl-4 py-2">
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        Managing it all alone is overwhelming.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="bg-orange-500 text-white px-12 py-4 rounded-full font-black text-lg border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-y-1 active:shadow-none transition-all">
+            Talk to an Expert
+        </button>
+
+    </div>
+</section>
+
+    <section class="bg-[#111111] py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+        
+        <div class="inline-flex items-center gap-2 mb-6 bg-[#1A1A1A] pr-4 rounded-lg overflow-hidden border border-gray-800">
+            <div class=" p-2">
+                <img src="/images/image 6.png" alt="Amazon" class="h-4 ">
+            </div>
+            <span class="text-white text-[10px] uppercase tracking-wider font-black">Growth <span class="text-orange-500">Business</span></span>
+        </div>
+
+        <h2 class="heading-font text-5xl md:text-7xl font-bold text-white uppercase leading-[0.9] mb-6">
+            How We Help You <br> Win on <span class="text-orange-500">Amazon</span>
+        </h2>
+        
+        <p class="text-gray-400 max-w-2xl mx-auto mb-16 text-lg font-medium">
+            At FINTRIXX, we don't guess—we use data-driven strategies to scale your business.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Make You Stand Out</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        Targeted marketing to reach the right buyers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Fix Your Rankings</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        SEO, keywords & ads for visibility.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Optimize Your Ads</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        No wasted budget—only high ROI advertising.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Manage Your Inventory</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        So you never run out of stock or overstock.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Keep Your Account Safe</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        Avoid suspensions, policy violations & account risks.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] p-8 rounded-2xl border border-gray-800 text-left flex flex-col hover:border-orange-500/50 transition-all duration-300">
+                <h4 class="text-orange-400 font-bold mb-4">We Scale Your Business</h4>
+                <div class="border-l-2 border-orange-500/30 pl-4 py-2">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        Expansion, market entry & growth.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="bg-orange-500 text-white px-12 py-4 rounded-full font-black text-lg border-2 border-black shadow-[4px_4px_0px_0px_rgba(255,255,255,0.1)] active:translate-y-1 active:shadow-none transition-all">
+            Talk to an Expert
+        </button>
+
+    </div>
+</section>
+
+
+<section class="bg-white py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+        
+        <div class="text-center mb-16">
+            <div class="inline-flex items-center gap-2 mb-4 bg-white border border-gray-200 pr-4 rounded-lg overflow-hidden shadow-sm">
+                <div class=" p-2">
+                    <img src="/images/image 6.png" alt="Amazon" class="h-4">
+                </div>
+                <span class="text-gray-600 text-xs font-bold uppercase tracking-tight">Contact <span class="text-orange-500">Us</span></span>
+            </div>
+            <h2 class="heading-font text-5xl md:text-6xl font-bold text-[#111] uppercase leading-none mb-4">
+                Let’s Scale Your <span class="text-orange-500">Business!</span>
+            </h2>
+            <p class="text-gray-500 font-semibold italic text-sm">FINTRIXX — Your Amazon Growth Partner</p>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-2xl shadow-2xl flex flex-col md:flex-row overflow-hidden relative">
+            
+            
+
+            <div class="md:w-5/12 p-10 border-r border-gray-100">
+                <p class="text-gray-400 font-bold mb-2">Naim</p>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-[#1A2B48] leading-tight mb-8">
+                    Book Your Strategy Session: Accelerate Your Growth!
+                </h3>
+                
+                <div class="space-y-4 text-gray-600">
+                    <p class="flex items-center gap-3 font-medium">
+                        <span class="text-xl text-gray-400">🕒</span> 30 min
+                    </p>
+                    <p class="flex items-center gap-3 font-medium">
+                        <span class="text-xl text-gray-400">📹</span> Web conferencing details provided upon confirmation.
+                    </p>
+                </div>
+
+                <button class="mt-40 text-blue-600 text-sm font-semibold hover:underline">
+                    Cookie settings
+                </button>
+            </div>
+
+            <div class="md:w-7/12 p-10">
+                <h4 class="text-xl font-bold text-[#1A2B48] mb-8">Select a Date & Time</h4>
+                
+                <div class="flex justify-center items-center gap-10 mb-8">
+                    <button class="text-gray-400 hover:text-black">&lt;</button>
+                    <span class="font-bold text-gray-700">March 2025</span>
+                    <button class="w-8 h-8 flex items-center justify-center bg-blue-50 text-blue-600 rounded-full hover:bg-blue-100">&gt;</button>
+                </div>
+
+                <div class="grid grid-cols-7 gap-y-4 text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-4">
+                    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                </div>
+                
+                <div class="grid grid-cols-7 gap-2 text-center text-sm">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span class="p-3 text-gray-400">1</span>
+    <span class="p-3 text-gray-400">2</span>
+    
+    <span class="p-3 text-gray-400">3</span>
+    <span class="p-3 text-gray-400">4</span>
+    <span class="p-3 text-gray-400">5</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">6</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">7</span>
+    <span class="p-3 text-gray-400">8</span>
+    <span class="p-3 text-gray-400">9</span>
+    
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">10</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">11</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">12</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">13</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">14</span>
+    <span class="p-3 text-gray-400">15</span>
+    <span class="p-3 text-gray-400">16</span>
+
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">17</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">18</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">19</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">20</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">21</span>
+    <span class="p-3 text-gray-400">22</span>
+    <span class="p-3 text-gray-400">23</span>
+
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">24</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">25</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">26</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">27</span>
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">28</span>
+    <span class="p-3 text-gray-400">29</span>
+    <span class="p-3 text-gray-400">30</span>
+
+    <span class="p-3 bg-blue-50 text-blue-600 rounded-full cursor-pointer hover:bg-blue-100 font-bold transition-colors">31</span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+                <div class="mt-10">
+                    <p class="font-bold text-gray-800 text-sm mb-2">Time zone</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-600">
+                        <span>🌐</span> Asia/Dhaka (3:00pm) ▾
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12 flex flex-col md:flex-row justify-center items-center gap-6 text-sm">
+            <div class="flex items-center gap-2 text-gray-600">
+                <span>📧</span> leadsbridgesdemo@example.com
+            </div>
+            <p class="text-gray-400">
+                <span class="text-orange-500 font-bold">Note:</span> Have a question? Need a strategy? We're here to help.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-[#111111] text-white pt-20 pb-10 px-6 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto ps-10">
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+            
+            <div class="space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8  rounded flex items-center justify-center">
+                        <img src="/images/Logo.png" alt="logo">
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+                    FINTRIXX – Your Amazon Growth Partner Since 2016, we boost Amazon success with expert SEO, PPC, and growth strategies.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="heading-font text-xl font-bold uppercase mb-6 tracking-wide">Home</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-orange-500 transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-orange-500 transition-colors">About</a></li>
+                    <li><a href="#" class="hover:text-orange-500 transition-colors">Services</a></li>
+                    <li><a href="#" class="hover:text-orange-500 transition-colors">Why Choose Us</a></li>
+                    <li><a href="#" class="hover:text-orange-500 transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="heading-font text-xl font-bold uppercase mb-6 tracking-wide">Contact</h4>
+                <div class="flex items-center gap-3 text-gray-400 text-sm">
+                    <span class="text-orange-500">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </span>
+                    <a href="mailto:leadsbridgesdemo@example.com" class="hover:text-orange-500 transition-colors">leadsbridgesdemo@example.com</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-gray-500 text-xs">
+                © 2026 Copyright Amazon
+            </p>
+            
+            <div class="flex gap-8 text-gray-500 text-xs">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms & Conditions</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+    <!-- Link to the external JavaScript file -->
+    <script src="/js/script.js" defer></script>
+</body>
+
+</html>

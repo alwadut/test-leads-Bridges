@@ -1,0 +1,42 @@
+.heading-font {
+    font-family: 'Oswald', sans-serif;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(var(--rot)); }
+    50% { transform: translateY(-20px) rotate(var(--rot)); }
+}
+
+.animate-float-left {
+    --rot: -12deg;
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-right {
+    --rot: 6deg;
+    animation: float 7s ease-in-out infinite;
+}
+
+/* Ensure Oswald is applied to the stats and subheadings */
+.heading-font {
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Custom color helper if needed */
+.text-orange-500 {
+    color: #FFA500;
+}
+
+/* Hard shadow button effect (matching your hero) */
+.shadow-hard {
+    box-shadow: 6px 6px 0px 0px #000;
+}
+
+/* Smooth scaling for the stat cards on hover */
+.grid > div {
+    transition: transform 0.3s ease;
+}
+
+.grid > div:hover {
+    transform: translateY(-5px);
+}
